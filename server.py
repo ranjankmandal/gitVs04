@@ -30,4 +30,4 @@ def get_weather():
 
 
 if __name__ == "__main__":
-    serve(app, host="0.0.0.0", port=50041)
+    serve(app, host="0.0.0.0", port=8000)
